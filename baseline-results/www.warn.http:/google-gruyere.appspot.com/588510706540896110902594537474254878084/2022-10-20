@@ -1,0 +1,18 @@
+Using the Automation Framework
+Job passiveScan-config set enableTags = false
+Job passiveScan-config set maxAlertsPerRule = 10
+Job spider set maxDuration = 1
+Job spider set url = https://www.warn.http:/
+Job passiveScan-wait set maxDuration = 0
+Job outputSummary set format = LONG
+Job outputSummary set summaryFile = /home/zap/zap_out.json
+Job passiveScan-config started
+Job passiveScan-config finished
+Job spider started
+Job spider requesting URL https://www.warn.http://google-gruyere.appspot.com/588510706540896110902594537474254878084//
+Job spider requesting URL https://www.warn.http:/
+Job spider finished
+Automation plan failures:
+	Job spider failed to access URL https://www.warn.http://google-gruyere.appspot.com/588510706540896110902594537474254878084// check that it is valid : www.warn.http: Name or service not known
+	Job spider failed to access URL https://www.warn.http:/ check that it is valid : www.warn.http
+LINK: http://google-gruyere.appspot.com/588510706540896110902594537474254878084/
